@@ -1,6 +1,23 @@
-# -hotel-sentiment-analysis
-Sentiment and aspect-based analysis of hotel reviews using big data analytics
 
+# Hotel Sentiment Analysis
+
+Sentiment and aspect-based analysis of hotel reviews using big data analytics.
+
+## Project Overview
+This project analyzes customer-generated reviews collected from online platforms to compare service quality perceptions between luxury hotels.
+
+The system applies sentiment analysis and aspect-based text analytics to extract customer emotions related to different service dimensions.
+
+## Data Source
+- YouTube comments collected using YouTube Data API v3
+
+## Tools and Technologies
+- Python
+- Google Colab
+- YouTube Data API
+
+## Repository Structure
+```python
 import os
 from googleapiclient.discovery import build
 
