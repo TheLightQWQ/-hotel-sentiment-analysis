@@ -16,7 +16,7 @@ The system applies sentiment analysis and aspect-based text analytics to extract
 - Google Colab
 - YouTube Data API
 
-## Repository Structure
+## Example: Data Collection Code
 ```python
 import os
 from googleapiclient.discovery import build
